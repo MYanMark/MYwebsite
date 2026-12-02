@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+    <meta name="description" content="Six case studies on Meng Yan’s frontend contributions to EAQWeb, including its marketplace, creator tools, community, and operations interfaces.">
+    <title>EAQWeb Case Studies | Meng Yan</title>
+    <link rel="stylesheet" href="css/style1.css">
+    <script src="js/projectdata.js" defer></script>
+    <script src="js/navigation.js" defer></script>
+</head>
+<body id="project-page">
+    <div id="navbar"></div>
+    <main id="main-content" class="site-container interior-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="portfolio.html">Projects</a>
+            <span aria-hidden="true">/</span>
+            <span aria-current="page">EAQWeb</span>
+        </nav>
+        <header class="series-header panel">
+            <div>
+                <p class="eyebrow">Frontend case study series</p>
+                <h1>EAQWeb <span> / EAQuan</span></h1>
+                <p class="page-intro">Building and iterating on the frontend of a marketplace and community for trading tools.</p>
+            </div>
+            <dl class="series-facts">
+                <div><dt>Role</dt><dd>Frontend implementation, integration, and validation</dd></div>
+                <div><dt>Scope</dt><dd>Marketplace, creator tools, community, and operations</dd></div>
+            </dl>
+        </header>
+
+        <div class="series-layout">
+            <aside class="case-index panel">
+                <nav aria-labelledby="case-index-title">
+                    <h2 id="case-index-title">In this series</h2>
+                    <ul>
+                        <li><a href="#foundation">Platform foundation</a></li>
+                        <li><a href="#marketplace">Marketplace discovery</a></li>
+                        <li><a href="#orders">Orders and downloads</a></li>
+                        <li><a href="#creator">Creator tools and parameters</a></li>
+                        <li><a href="#community">Community and mobile</a></li>
+                        <li><a href="#operations">Operations and release checks</a></li>
+                    </ul>
+                </nav>
+            </aside>
+
+            <div class="case-stack">
+                <article id="foundation" class="case-card panel">
+                    <h2>Platform foundation</h2>
+                    <p class="case-summary">From supplied designs to a responsive site with connected navigation, data, and interaction states.</p>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>The homepage and product areas needed to connect marketplace, news, community, and event content. Each page also needed to handle loading, empty results, and user state.</dd></div>
+                        <div><dt>My contribution</dt><dd>I implemented and iterated major frontend pages from supplied designs, wiring navigation, data and account states, and responsive layouts. I helped align shared cards, buttons, and dialogs across pages.</dd></div>
+                        <div><dt>What improved</dt><dd>The homepage became a starting point for multiple product areas. Those pages shared a consistent structure for navigation and common UI states.</dd></div>
+                    </dl>
+                </article>
+
+                <article id="marketplace" class="case-card panel">
+                    <h2>Marketplace discovery</h2>
+                    <p class="case-summary">Making it easier to narrow down a catalog of Expert Advisors (EAs) and trading indicators.</p>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>Finding a category meant paging through a long horizontal tag list. Search, filters, and sorting were also presented differently across views.</dd></div>
+                        <div><dt>My contribution</dt><dd>I helped group related tags and replace the long strip with a category menu. I refined selection, clearing, search suggestions, sorting, and the mobile layout.</dd></div>
+                        <div><dt>What improved</dt><dd>Visitors could narrow the catalog by product type, category, and keyword. In the product detail view, I helped bring images, price, author, and related files into the same decision path.</dd></div>
+                    </dl>
+                </article>
+
+                <article id="orders" class="case-card panel">
+                    <h2>Orders and downloads</h2>
+                    <p class="case-summary">Connecting the steps between getting a product and retrieving its file.</p>
+                    <figure class="case-flow">
+                        <figcaption>Product acquisition flow</figcaption>
+                        <ol class="flow-steps">
+                            <li>Product details</li>
+                            <li>Confirm or pay</li>
+                            <li>Order history</li>
+                            <li>File download</li>
+                        </ol>
+                    </figure>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>Free and paid products had different acquisition paths. A user could finish one of those paths and still run into a download failure.</dd></div>
+                        <div><dt>My contribution</dt><dd>I helped connect confirmation, payment, order history, and repeat downloads. When a download failed in one environment, I compared page behavior, session state, and request responses to narrow down the issue.</dd></div>
+                        <div><dt>What improved</dt><dd>The updated flow gave users a clearer route from product details to their files. The download change passed a build check, with production behavior subject to deployment verification.</dd></div>
+                    </dl>
+                </article>
+
+                <article id="creator" class="case-card panel">
+                    <h2>Creator tools and parameters</h2>
+                    <p class="case-summary">Giving parameter files their own publishing and purchase flow while preserving their relationship to an EA.</p>
+                    <figure class="case-flow">
+                        <figcaption>Parameter lifecycle</figcaption>
+                        <ol class="flow-steps">
+                            <li>Publish or update</li>
+                            <li>Review changes</li>
+                            <li>Preview or acquire</li>
+                            <li>Orders and earnings</li>
+                        </ol>
+                    </figure>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>Parameter files had started as attachments. Independent publishing introduced questions about version history, who could preview or acquire a file, and how orders and earnings should appear.</dd></div>
+                        <div><dt>My contribution</dt><dd>I helped refine creator listings, update and review states, and formatted SET file previews. I worked through free and paid display rules, existing EA ownership, historical orders, and how parameter earnings appeared to their creators.</dd></div>
+                        <div><dt>What improved</dt><dd>Creators gained a clearer place to manage parameters. Buyers could see each file’s relationship to its EA and which details were available before acquiring it.</dd></div>
+                    </dl>
+                </article>
+
+                <article id="community" class="case-card panel">
+                    <h2>Community and mobile</h2>
+                    <p class="case-summary">Connecting discussions, authors, and marketplace products across screen sizes.</p>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>Publishing and reading views handled topics, mentions, and linked products differently. On phones, the reply field and emoji panel could compete for space.</dd></div>
+                        <div><dt>My contribution</dt><dd>I helped align post rendering and composition for topics, mentions, images, and EA links. I also iterated on comment and reply entry points, author profiles, and the layout of mobile controls.</dd></div>
+                        <div><dt>What improved</dt><dd>Readers could move between a post, its discussion, the author, and a related EA. On mobile, publishing and replying had more accessible entry points and better use of the available space.</dd></div>
+                    </dl>
+                </article>
+
+                <article id="operations" class="case-card panel">
+                    <h2>Operations and release checks</h2>
+                    <p class="case-summary">Making routine content updates easier to manage and testing workflows across environments.</p>
+                    <dl class="case-details">
+                        <div><dt>Problem</dt><dd>Promotional assets were difficult to switch without a code change. Some publish, verification, and download flows produced different results in local, test, and production environments.</dd></div>
+                        <div><dt>My contribution</dt><dd>I helped implement interfaces for banners, article content, and campaign images, then checked how actions such as adding, ordering, and removing items connected to the corresponding requests. I also helped diagnose login and verification behavior and resolve branch conflicts during delivery.</dd></div>
+                        <div><dt>What improved</dt><dd>The work gave operations staff a configuration path for routine content changes. Release checks also accounted for the deployed version, the request behavior, and the user-visible result.</dd></div>
+                    </dl>
+                </article>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

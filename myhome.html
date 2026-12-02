@@ -1,49 +1,69 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
-    <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
-    <meta name="author" content="Meng Yan">
-    <title>Myhome</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+    <meta name="description" content="Meng Yan’s portfolio of frontend development, product workflows, and information technology projects.">
+    <title>Meng Yan | Frontend &amp; IT Portfolio</title>
     <link rel="stylesheet" href="css/style1.css">
-    <script src="js/projectdata.js" defer></script>
-    <script src="js/mainscript.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
     <div id="navbar"></div>
+    <main id="main-content" class="site-container home-page">
+        <div class="home-grid">
+            <section class="home-hero panel" aria-labelledby="intro-title">
+                <p class="eyebrow">Frontend development &amp; IT</p>
+                <h1 id="intro-title">Meng Yan</h1>
+                <p class="hero-description">I build responsive web interfaces and make it easier for people to move through complex workflows.</p>
+                <div class="actions">
+                    <a class="button button-primary" href="portfolio.html">View my projects</a>
+                    <a class="button" href="about.html">About me</a>
+                </div>
+            </section>
+            <aside class="profile-card panel" aria-label="Profile">
+                <img class="profile-avatar" src="photo/myphoto.jpg" width="144" height="144" alt="Portrait of Meng Yan">
+                <h2>B.S. in Information Technology</h2>
+                <p>University of Washington Tacoma</p>
+            </aside>
+        </div>
 
-    <!-- Animated Blocks -->
-    <div class="animation-block animation-left"></div>
-    <div class="animation-block animation-right"></div>
-
-    <!-- Main Content -->
-    <main>
-        <h1>MY's Homepage</h1>
-        <section id="about">
-            <img src="photo/myphoto.jpg" alt="My Photo">
-            <div class="content">
-                <h2>About Me</h2>
-                <p>Hi, my name is Meng Yan. This is my personal web page to show my background and projects in IT.</p>
-                <p>I graduated in Winter 2025 with a Bachelor’s degree in Information Technology from the University of Washington Tacoma. I’m currently seeking a position where I can apply my skills and continue to grow professionally.</p>
-                <p>In my spare time, I enjoy history, humanities, music, and writing novels.</p>
-                <button onclick="location.href='about.html'">Learn More</button>
+        <section class="section-block" aria-labelledby="work-title">
+            <div class="section-header">
+                <div>
+                    <h2 id="work-title">Selected work</h2>
+                    <p>Product development, full-stack web work, and IT projects.</p>
+                </div>
+                <a class="button button-soft" href="portfolio.html">All projects</a>
             </div>
-        </section>
-        <section id="portfolio">
-            <div class="content">
-                <h2>Portfolio</h2>
-                <p>Check out my projects:</p>
-                <button onclick="location.href='portfolio.html'">View Portfolio</button>
+            <div class="card-grid">
+                <article class="project-card panel">
+                    <div class="project-graphic graphic-market" aria-hidden="true"><span></span><span></span><span></span></div>
+                    <div class="project-card-copy">
+                        <p class="card-label">Case study series</p>
+                        <h3><a href="eaquan.html">EAQWeb / EAQuan</a></h3>
+                        <p>Frontend implementation and iteration across a digital marketplace, creator tools, and a trading community.</p>
+                    </div>
+                </article>
+                <article class="project-card panel">
+                    <img class="project-image" src="photo/login.png" loading="lazy" alt="">
+                    <div class="project-card-copy">
+                        <p class="card-label">Full-stack development</p>
+                        <h3><a href="studenttutor.html">Student–Tutor Web Portal</a></h3>
+                        <p>A role-based portal for student and tutor workflows, including sign-in, assignments, and student search.</p>
+                    </div>
+                </article>
+                <article class="project-card panel">
+                    <img class="project-image" src="photo/workflow1.png" loading="lazy" alt="">
+                    <div class="project-card-copy">
+                        <p class="card-label">IT internship</p>
+                        <h3><a href="usaf.html">USAF IT Program</a></h3>
+                        <p>Checklist and workflow development for an internal IT program.</p>
+                    </div>
+                </article>
             </div>
-            <img src="photo/work.png" alt="Portfolio Image">
         </section>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
 </body>
 </html>

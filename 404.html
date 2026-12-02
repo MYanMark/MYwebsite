@@ -2,36 +2,33 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
-    <meta name="description" content="404 Page Not Found - Meng Yan's Website">
-    <meta name="author" content="Meng Yan">
-    <title>404 Not Found</title>
-
-    <!-- Link external CSS style -->
-    <link rel="stylesheet" href="css/indexstyle.css">
-
-    <!-- Link external JS script -->
-    <script src="js/indexscript.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'">
+    <meta name="description" content="This portfolio page could not be found.">
+    <title>Page not found | Meng Yan</title>
+    <script>
+        if (location.protocol === "https:" || location.protocol === "http:") {
+            const repository = location.pathname.split("/")[1];
+            const base = document.createElement("base");
+            base.href = repository.toLowerCase() === "mywebsite" ? "/" + repository + "/" : "/";
+            document.head.append(base);
+        }
+    </script>
+    <link rel="stylesheet" href="css/style1.css">
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
-    <div class="card">
-        <h2>404 - Page Not Found</h2>
-        <p>Sorry, the page you are looking for does not exist.</p>
-
-        <!-- Return button -->
-        <button id="returnButton" class="verify-box">Go Back</button>
-    </div>
-
-    <!-- Script for handling return logic -->
-    <script>
-      document.getElementById('returnButton').addEventListener('click', function() {
-          if (document.referrer) {
-              window.history.back();
-          } else {
-              window.location.href = "myhome.html";
-          }
-      });
-    </script>
+    <div id="navbar"></div>
+    <main id="main-content" class="site-container simple-page">
+        <section class="panel error-card">
+            <p class="eyebrow">404</p>
+            <h1>Page not found</h1>
+            <p>The address may have changed. You can find all current projects in the portfolio.</p>
+            <div class="actions">
+                <a class="button button-primary" href="myhome.html">Go to home</a>
+                <a class="button" href="portfolio.html">View projects</a>
+            </div>
+        </section>
+    </main>
 </body>
 </html>

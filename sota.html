@@ -1,16 +1,15 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
     <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
     <meta name="author" content="Meng Yan">
     <title>Seattle Ocean Travel Agency</title>
     <link rel="stylesheet" href="css/style1.css">
-        <script src="js/security.js" defer></script>
     <script src="js/projectdata.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 
 </head>
 <body id="project-page">
@@ -18,19 +17,19 @@
     <div id="navbar"></div>
 
     <!-- Main Content -->
-    <main>
-        <div class="title-section">
-            <h2>Seattle Ocean Travel Agency Website Development</h2>
-        </div>
+    <main id="main-content" class="site-container interior-page">
+        <header class="page-heading">
+            <h1>Seattle Ocean Travel Agency Website Development</h1>
+        </header>
         <section class="project-content">
             <!-- Image gallery: stacked vertically -->
-            <div class="image-gallery-vertical">
+            <div class="image-gallery-vertical panel">
                 <img src="photo/webpagebar.png" alt="Webpage Bar">
                 <img src="photo/tourpage.png" alt="Tour Page">
                 <img src="photo/servicespage.png" alt="Services Page">
             </div>
             <!-- Expanded text content -->
-            <div class="text-content-expanded">
+            <div class="text-content-expanded panel">
                 <div class="text-container">
                     <p class="st1">Team Collaboration:</p>
                     <p>Worked with a team of four in the creation of a travel agency website, and secured a client for the project, defining the website type and direction.</p>
@@ -49,14 +48,6 @@
                 </div>
             </div>
         </section>
-        <div class="project-nav">
-            <button onclick="location.href='lab.html'">Previous Project</button>
-            <button onclick="location.href='portfolio.html'">Return to Menu</button>
-            <button onclick="location.href='usaf.html'">Next Project</button>
-        </div>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
 </body>
 </html>

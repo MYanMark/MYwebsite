@@ -1,92 +1,56 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
-    <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
-    <meta name="author" content="Meng Yan">
-    <title>About Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+    <meta name="description" content="About Meng Yan: frontend and IT experience, EAQuan contributions, and CompTIA Security+ ce certification.">
+    <title>About | Meng Yan</title>
     <link rel="stylesheet" href="css/style1.css">
-    <script src="js/security.js" defer></script>
-    <script src="js/projectdata.js" defer></script>
     <script src="js/mainscript.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
-
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
     <div id="navbar"></div>
-
-    <!-- Animated Blocks -->
-    <div class="animation-block animation-left"></div>
-    <div class="animation-block animation-right"></div>
-
-    <!-- Main Content -->
-    <main id="about-page">
-        <h1>About Me</h1>
-
-        <!-- Toggle Buttons -->
-        <div class="toggle-buttons">
-            <button id="abilities-button" onclick="showContent('abilities')">Abilities</button>
-            <button id="myself-button" onclick="showContent('myself')">Personal</button>
+    <main id="main-content" class="site-container interior-page">
+        <header class="page-heading">
+            <h1>About me</h1>
+        </header>
+        <div class="about-layout">
+            <aside class="panel about-profile">
+                <img src="photo/myphoto.jpg" alt="Meng Yan">
+                <h2>Meng Yan</h2>
+                <p>University of Washington Tacoma<br>B.S. in Information Technology</p>
+                <a class="button button-soft" href="contact.html">Get in touch</a>
+                <section class="about-certificate" aria-labelledby="security-certification">
+                    <img src="photo/comptia-security-ce-certification.png" width="72" height="72" alt="">
+                    <div>
+                        <h3 id="security-certification">CompTIA Security+ ce</h3>
+                        <p>Certification</p>
+                    </div>
+                </section>
+            </aside>
+            <div class="panel about-content">
+                <div class="about-switch" role="group" aria-label="About me topics" hidden>
+                    <button class="button" type="button" aria-controls="experience" aria-pressed="true">Experience</button>
+                    <button class="button" type="button" aria-controls="personal" aria-pressed="false">Personal</button>
+                </div>
+                <section id="experience" class="about-section">
+                    <h2>Experience</h2>
+                    <p>I am an Information Technology graduate from the University of Washington Tacoma with practical experience in web development, front-end implementation, and IT systems.</p>
+                    <p>In 2026, I played a key role in building the EAQuan website from the ground up, helping transform an initial concept into a functional digital marketplace and community platform for automated trading software and indicators. My work covered responsive front-end development, marketplace functionality, product publishing and purchasing workflows, community features, and administrative interfaces. I also participated in API integration, application troubleshooting, and collaborative development using Git.</p>
+                    <p>I am experienced in using AI-assisted tools to support software development, debugging, technical research, documentation, and content creation. I focus on combining AI capabilities with independent problem-solving, testing, and validation to improve development efficiency and work quality.</p>
+                    <p>My technical background includes JavaScript, HTML, CSS, SQL, Java, C#, and Linux. Through previous projects and internships, I have also gained experience in full-stack development, database management, workflow improvement, and information security.</p>
+                    <p>I am interested in software development, web development, and IT-related opportunities where I can apply my technical skills and AI-assisted workflows to practical engineering challenges.</p>
+                </section>
+                <section id="personal" class="about-section">
+                    <h2>Personal</h2>
+                    <p>Outside of technology, I enjoy history, the humanities, music, and writing fiction.</p>
+                    <p>As an Asian American, I draw on both American and Asian cultural perspectives. That shapes how I communicate, adapt to new environments, and collaborate with people from different backgrounds.</p>
+                    <img src="photo/normalphoto.jpg" class="about-photo" loading="lazy" alt="Meng Yan outside of work">
+                </section>
+            </div>
         </div>
-
-        <!-- Abilities Section -->
-        <section id="abilities" class="about-section">
-            <div class="section-container">
-                <div class="image-column-about">
-                    <img src="photo/myphoto.jpg" alt="Portrait Photo">
-                    <img src="photo/Me2.jpg" alt="Graduation Photo">
-                </div>
-                <div class="text-content">
-                    <h2>About My Abilities</h2>
-                    <p>
-                        Hello, my name is Meng Yan. I graduated in Winter 2025 with a B.S. in Information Technology from the University of Washington Tacoma.
-                        I’m passionate about cybersecurity, network security, and information assurance, and I am actively seeking a role where I can apply and continue growing my skills in these areas.
-                        My academic background includes programming in Java and C#, web development, database design and management, systems analysis, threat modeling, and Windows/Linux administration.
-                    </p>
-                    <p>
-                        I’ve developed interactive websites using HTML, CSS, and JavaScript, and contributed to team-based projects such as a travel agency website,
-                        where I was responsible for both technical implementation and client communication. I also served as the primary developer for a student-tutor platform using JavaScript,
-                        Node.js, and SQL Server, where I implemented secure login features, access control, and assignment management. Additionally, I’ve configured network environments with routers and
-                        switches, participated in CTF competitions, and completed a internship with the U.S. Air Force, gaining hands-on experience in secure workflow design and HIPAA compliance.
-                    </p>
-                    <p>
-                        I value collaboration, adaptability, and continuous learning in every project I undertake.
-                        I also look forward to applying my skills in a professional setting where I can both contribute value and continue to grow.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Personal Section -->
-        <section id="myself" class="about-section hidden">
-            <div class="section-container">
-                <div class="image-column-about">
-                    <img src="photo/normalphoto.jpg" alt="Personal Image">
-                    <img src="photo/Me3.jpg" alt="Personal Image">
-                </div>
-                <div class="text-content">
-                    <h2>About Myself</h2>
-                    <p>
-                        I am driven by a genuine interest in technology, a desire to continuously improve, and a strong sense of responsibility in all my tasks.
-                        Outside of academic and professional life, I enjoy exploring history, humanities, music, and writing some story—
-                        interests that help keep me well-rounded and creative in my approach to problem-solving.
-                    </p>
-                    <p>
-                        As an Asian American, I have a deep understanding of both American and Asian cultures, which enables me to navigate diverse environments, embrace different perspectives, and contribute to a culture of inclusivity and collaboration. 
-                        This multicultural experience has helped me gain a broader cultural perspective and develop flexible ways of thinking—skills that enhance my adaptability and effectiveness in diverse teams.
-                    </p>
-                    <p>
-                        I’m also highly adaptable and quick to learn in new environments, enabling me to adjust smoothly to changing situations.
-                    </p>
-                </div>
-            </div>
-        </section>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
 </body>
 </html>

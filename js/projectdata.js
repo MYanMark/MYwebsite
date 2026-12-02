@@ -1,34 +1,36 @@
-// Define the list of projects
 const projects = [
     {
+        title: "EAQWeb / EAQuan",
+        category: "Case study series",
+        description: "Frontend implementation and iteration across a marketplace, creator tools, and a trading community.",
+        link: "eaquan.html",
+    },
+    {
         title: "Seattle Ocean Travel Agency",
-        description: "A travel agency project involving website design and development with user-friendly interfaces.",
+        category: "Web development",
+        description: "Website design and development for a travel agency, including tour listings and service pages.",
         image: "photo/webpagebar.png",
         link: "sota.html",
     },
     {
         title: "USAF IT Program",
-        description: "An internship project sponsored by the U.S. Air Forcein Fall 2024. Objective was to improve internal task management and compliance workflows while ensuring security and accessibility.",
+        category: "IT internship",
+        description: "Checklist and workflow development for an internal IT program during my U.S. Air Force internship.",
         image: "photo/workflow1.png",
         link: "usaf.html",
     },
     {
-        title: "Student-Tutor Web Portal Development",
-        description: "Designed and developed a full-stack web portal using HTML, CSS, JavaScript, Node.js (Express), and MySQL with role-based access for Students and Tutors.",
+        title: "Studentâ€“Tutor Web Portal",
+        category: "Full-stack development",
+        description: "A role-based portal for student and tutor workflows, including sign-in, assignments, and student search.",
         image: "photo/login.png",
         link: "studenttutor.html",
     },
     {
         title: "Network Address Physics Laboratory",
-        description: "A laboratory project focusing on network configuration, testing, and performance analysis.",
+        category: "Networking",
+        description: "Network configuration, interface verification, and connectivity testing in a simulated environment.",
         image: "photo/codeshort.png",
         link: "lab.html",
-    }
-    /*£¬{
-        title: "Project title",
-        description: "Description of the project.",
-        image: "image-file.png",
-        link: "html-page.html"
-    }*/
+    },
 ];
-

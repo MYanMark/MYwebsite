@@ -2,29 +2,43 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
-    <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
-    <meta name="author" content="Meng Yan">
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="css/portfolio.css">
-    <script src="js/security.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+    <meta name="description" content="Selected frontend, web development, and IT projects by Meng Yan.">
+    <title>Projects | Meng Yan</title>
+    <link rel="stylesheet" href="css/style1.css">
     <script src="js/projectdata.js" defer></script>
     <script src="js/portfolio.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 </head>
-<body id="portfolio-page">
-    <!-- Navigation Bar -->
+<body>
     <div id="navbar"></div>
-
-    <!-- Main Content -->
-    <main>
-        <h1 class="portfolio-title">Explore My Projects</h1>
-        <div id="portfolio-container" class="portfolio-content">
-        </div>
+    <main id="main-content" class="site-container interior-page">
+        <header class="page-heading">
+            <h1>Projects</h1>
+            <p class="page-intro">Frontend development, full-stack web projects, and applied information technology.</p>
+        </header>
+        <section class="featured-project panel" aria-labelledby="featured-title">
+            <div>
+                <p class="eyebrow">Featured case study series</p>
+                <h2 id="featured-title">EAQWeb / EAQuan</h2>
+                <p>My frontend work on a trading-tools marketplace, from implementing product designs to refining creator, order, and community workflows.</p>
+                <a class="button button-primary" href="eaquan.html" data-featured-project>Read the case studies</a>
+            </div>
+            <div class="project-graphic graphic-market" aria-hidden="true"><span></span><span></span><span></span></div>
+        </section>
+        <section class="section-block" aria-labelledby="other-projects-title">
+            <div class="section-header"><h2 id="other-projects-title">More projects</h2></div>
+            <div id="portfolio-container" class="card-grid"></div>
+            <noscript>
+                <ul class="quick-links">
+                    <li><a href="sota.html">Seattle Ocean Travel Agency</a></li>
+                    <li><a href="usaf.html">USAF IT Program</a></li>
+                    <li><a href="studenttutor.html">Student–Tutor Web Portal</a></li>
+                    <li><a href="lab.html">Network Address Physics Laboratory</a></li>
+                </ul>
+            </noscript>
+        </section>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
 </body>
 </html>

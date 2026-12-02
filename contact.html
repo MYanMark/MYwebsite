@@ -1,79 +1,49 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
-    <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
-    <meta name="author" content="Meng Yan">
-    <title>Contact Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+    <meta name="description" content="Contact Meng Yan by email, phone, or professional profiles.">
+    <title>Contact | Meng Yan</title>
     <link rel="stylesheet" href="css/style1.css">
-    <script src="js/projectdata.js" defer></script>
-    <script src="js/mainscript.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 </head>
 <body>
-    <!-- Navigation Bar -->
     <div id="navbar"></div>
-
-    <!-- Animated Blocks -->
-    <div class="animation-block animation-left"></div>
-    <div class="animation-block animation-right"></div>
-
-    <!-- Main Content -->
-    <main>
-        <h1>Contact Me</h1>
-
-        <!-- Contact Information -->
-        <section class="content-section">
-            <div class="text-content centered">
-                <h2>Contact Me</h2>
-                <p>Call: (+1) 253-290-9338</p>
-                <p>Email: <a href="mailto:my7798918@gmail.com">my7798918@gmail.com</a></p>
-                <p>Handshake: <a href="https://tacomauw.joinhandshake.com/profiles/33786972" target="_blank">tacomauw.joinhandshake.com/profiles/33786972</a></p>
-                <p>LinkedIn: <a href="https://linkedin.com/in/meng-yan-935476225" target="_blank">linkedin.com/in/meng-yan-935476225</a></p>
-                <p>Address: 409 S 23rd St, Tacoma, WA 98402</p>
-            </div>
-        </section>
-
-        <!-- Contact Form -->
-        <section id="contact-form-section">
-            <form action="#" method="post" class="contact-form" onsubmit="return validateForm()">
-                <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name" required>
-
-                <label for="email">Your Email:</label>
-                <input type="email" id="email" name="email" required>
-
-                <label for="message">Your Message:</label>
-                <textarea id="message" name="message" rows="5" placeholder="Max 20 words" required></textarea>
-
-                <button type="submit">Send Message</button>
-                <p class="warning-text">
-                <p class="warning-text">
-                    Note: This contact form is currently non-functional because the site is hosted on GitHub Pages.It is included for display purposes only.<br>
-                    Please contact me directly at <a href="mailto:my7798918@gmail.com">my7798918@gmail.com</a>.
-                </p>
-            </form>
-        </section>
+    <main id="main-content" class="site-container interior-page">
+        <header class="page-heading">
+            <h1>Contact</h1>
+            <p class="page-intro">Get in touch about my work or a potential collaboration.</p>
+        </header>
+        <div class="contact-grid">
+            <section class="panel contact-card">
+                <h2>Email and phone</h2>
+                <dl class="contact-methods">
+                    <div>
+                        <dt>Email</dt>
+                        <dd>
+                            <a href="mailto:my7798918@gmail.com">my7798918@gmail.com</a>
+                            <span class="contact-alternative"><span class="contact-or">or</span> <a href="mailto:1337330439@qq.com">1337330439@qq.com</a></span>
+                        </dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd>
+                            <a href="tel:+12532909338">+1 253-290-9338</a>
+                            <span class="contact-alternative"><span class="contact-or">or</span> <a href="tel:+8613760712609">+86 13760712609</a></span>
+                        </dd>
+                    </div>
+                </dl>
+            </section>
+            <section class="panel contact-card">
+                <h2>Professional profiles</h2>
+                <ul class="quick-links">
+                    <li><a href="https://linkedin.com/in/meng-yan-935476225">LinkedIn</a></li>
+                    <li><a href="https://tacomauw.joinhandshake.com/profiles/33786972">Handshake</a></li>
+                </ul>
+            </section>
+        </div>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
-
-    <script>
-        // Validation function to enforce a 20-word limit on the message
-        function validateForm() {
-            const message = document.getElementById("message").value.trim();
-            const wordCount = message.split(/\s+/).filter(word => word).length;
-
-            if (wordCount > 20) {
-                alert("Your message exceeds the 20-word limit. Please shorten your message.");
-                return false;
-            }
-
-            return true;
-        }
-    </script>
 </body>
 </html>

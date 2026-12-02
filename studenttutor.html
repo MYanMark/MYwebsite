@@ -1,35 +1,34 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self' 'unsafe-inline';">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
     <meta name="description" content="This is my personal website, to show my projects, skills, and contact information.">
     <meta name="author" content="Meng Yan">
     <title>Student-Tutor Website</title>
     <link rel="stylesheet" href="css/style1.css">
-        <script src="js/security.js" defer></script>
     <script src="js/projectdata.js" defer></script>
-    <script src="js/navfooter.js" defer></script>
+    <script src="js/navigation.js" defer></script>
 </head>
 <body id="project-page">
     <!-- Navigation Bar -->
     <div id="navbar"></div>
 
     <!-- Main Content -->
-    <main>
-        <div class="title-section">
-            <h2>Student-Tutor Website</h2>
-        </div>
+    <main id="main-content" class="site-container interior-page">
+        <header class="page-heading">
+            <h1>Student-Tutor Website</h1>
+        </header>
         <section class="project-content">
             <!-- Image gallery: stacked vertically -->
-            <div class="image-gallery-vertical">
+            <div class="image-gallery-vertical panel">
                 <img src="photo/login.png" alt="log in page">
                 <img src="photo/studentlist.png" alt="student list">
                 <img src="photo/search.png" alt="search in list">
             </div>
             <!-- Expanded text content -->
-            <div class="text-content-expanded">
+            <div class="text-content-expanded panel">
                 <div class="text-container">
                     <p>
                         This full-stack web portal was developed as part of a team project, where I served as the primary developer responsible for most of the technical implementation.
@@ -59,14 +58,6 @@
                 </div>
             </div>
         </section>
-        <div class="project-nav">
-            <button onclick="location.href='usaf.html'">Previous Project</button>
-            <button onclick="location.href='portfolio.html'">Return to Menu</button>
-            <button onclick="location.href='lab.html'">Next Project</button>
-        </div>
     </main>
-
-    <!-- Footer -->
-    <div id="footer"></div>
 </body>
 </html>
